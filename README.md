@@ -55,7 +55,7 @@ The dashboard includes:
 ```text
 Customer-Churn-Analysis/
 │
-├── modules/
+├── Modules/
 │   ├── load.py
 │   ├── cleaning.py
 │   ├── feature_eng.py
@@ -64,7 +64,9 @@ Customer-Churn-Analysis/
 ├── PowerBI/
 │   ├── Customer_Churn_Dashboard.pbix
 │   └── dashboard_preview.png
-│
+│├── Raw_Data/
+│   ├── customer_churn.db
+│   └── customer_churn_data_raw.xlsx
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -95,6 +97,5 @@ Customer-Churn-Analysis/
 
 IIT Jodhpur | BS in AI & Data Science
 
-Interested in Data Science, Machine Learning, Analytics and Business Intelligence.
 
 A portfolio project focused on practical data analysis, data preparation and business intelligence.
